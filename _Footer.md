@@ -1,0 +1,1 @@
+pengajar kelas informatika di SMPN 1 Ngawi
